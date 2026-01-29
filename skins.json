@@ -1,0 +1,3776 @@
+{
+  "playerName": "P4ulinPinhou",
+  "playerId": 2615634221884832,
+  "skins": [
+    {
+      "championId": 1,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 1000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Annie",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Annie/Skins/Base/Images/annie_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Annie/Skins/Base/Images/annie_splash_tile_0.jpg"
+    },
+    {
+      "championId": 3,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 3000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Galio",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Galio/Skins/Base/Images/galio_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Galio/Skins/Base/Images/galio_splash_tile_0.jpg"
+    },
+    {
+      "championId": 4,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 4000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Twisted Fate",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/TwistedFate/skins/base/Images/twistedfate_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/TwistedFate/skins/base/Images/twistedfate_splash_tile_0.jpg"
+    },
+    {
+      "championId": 4,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/4/4011.png",
+      "disabled": false,
+      "id": 4011,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Pulsefire Twisted Fate",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1677369639000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/TwistedFate/skins/Skin11/Images/twistedfate_splash_centered_11.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/TwistedFate/skins/Skin11/Images/twistedfate_splash_tile_11.jpg"
+    },
+    {
+      "championId": 4,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/4/4045.png",
+      "disabled": false,
+      "id": 4045,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Twisted Fate Vitorioso",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1746153914000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/TwistedFate/skins/Skin45/Images/twistedfate_splash_centered_45.SKINS_TwistedFate_Skin45.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/TwistedFate/skins/Skin45/Images/twistedfate_splash_tile_45.SKINS_TwistedFate_Skin45.jpg"
+    },
+    {
+      "championId": 5,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 5000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Xin Zhao",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/XinZhao/Skins/Base/Images/XinZhaoRework_splash_centered_0.XinZhaoRework.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/XinZhao/Skins/Base/Images/XinZhaoRework_splash_tile_0.XinZhaoRework.jpg"
+    },
+    {
+      "championId": 7,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 7000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "LeBlanc",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Leblanc/Skins/Base/Images/Leblanc_splash_centered_0.Leblanc_Rework.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Leblanc/Skins/Base/Images/Leblanc_splash_tile_0.Leblanc_Rework.jpg"
+    },
+    {
+      "championId": 7,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/7/7020.png",
+      "disabled": false,
+      "id": 7020,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "LeBlanc Congregação das Bruxas",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1630254373000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Leblanc/Skins/Skin20/Images/Leblanc_splash_centered_20.Leblanc_Rework.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Leblanc/Skins/Skin20/Images/Leblanc_splash_tile_20.Leblanc_Rework.jpg"
+    },
+    {
+      "championId": 8,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 8000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Vladimir",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Vladimir/Skins/Base/Images/vladimir_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Vladimir/Skins/Base/Images/vladimir_splash_tile_0.jpg"
+    },
+    {
+      "championId": 10,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 10000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Kayle",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Kayle/Skins/Base/Images/kayle_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Kayle/Skins/Base/Images/kayle_splash_tile_0.jpg"
+    },
+    {
+      "championId": 11,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 11000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Master Yi",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/MasterYi/Skins/Base/Images/masteryi_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/MasterYi/Skins/Base/Images/masteryi_splash_tile_0.jpg"
+    },
+    {
+      "championId": 11,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/11/11052.png",
+      "disabled": false,
+      "id": 11052,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Master Yi Florescer Espiritual",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1665338719000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/MasterYi/Skins/Skin52/Images/masteryi_splash_centered_52.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/MasterYi/Skins/Skin52/Images/masteryi_splash_tile_52.jpg"
+    },
+    {
+      "championId": 12,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 12000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Alistar",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Alistar/Skins/Base/Images/alistar_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Alistar/Skins/Base/Images/alistar_splash_tile_0.jpg"
+    },
+    {
+      "championId": 13,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 13000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Ryze",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ryze/Skins/Base/Images/ryze_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ryze/Skins/Base/Images/ryze_splash_tile_0.jpg"
+    },
+    {
+      "championId": 13,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 13009,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Ryze Barba Branca",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1627757137000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ryze/Skins/Skin09/Images/ryze_splash_centered_9.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ryze/Skins/Skin09/Images/ryze_splash_tile_9.jpg"
+    },
+    {
+      "championId": 15,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 15000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Sivir",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Sivir/Skins/Base/Images/sivir_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Sivir/Skins/Base/Images/sivir_splash_tile_0.jpg"
+    },
+    {
+      "championId": 15,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/15/15010.png",
+      "disabled": false,
+      "id": 15010,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Sivir Entregadora de Pizza",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1693519177000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Sivir/Skins/Skin10/Images/sivir_splash_centered_10.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Sivir/Skins/Skin10/Images/sivir_splash_tile_10.jpg"
+    },
+    {
+      "championId": 16,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 16000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Soraka",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Soraka/Skins/Base/Images/soraka_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Soraka/Skins/Base/Images/soraka_splash_tile_0.jpg"
+    },
+    {
+      "championId": 17,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 17000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Teemo",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Teemo/Skins/Base/Images/teemo_splash_centered_0.ASU_Teemo.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Teemo/Skins/Base/Images/teemo_splash_tile_0.ASU_Teemo.jpg"
+    },
+    {
+      "championId": 18,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 18000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Tristana",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Tristana/Skins/Base/Images/tristana_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Tristana/Skins/Base/Images/tristana_splash_tile_0.jpg"
+    },
+    {
+      "championId": 18,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 18003,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Tristana Bombeira",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1754006773000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Tristana/Skins/Skin03/Images/tristana_splash_centered_3.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Tristana/Skins/Skin03/Images/tristana_splash_tile_3.jpg"
+    },
+    {
+      "championId": 19,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/19/19001.png",
+      "disabled": false,
+      "id": 19001,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Warwick Cinzento",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1757041395000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Warwick/Skins/Skin01/Images/warwick_splash_centered_1.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Warwick/Skins/Skin01/Images/warwick_splash_tile_1.jpg"
+    },
+    {
+      "championId": 20,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 20000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Nunu e Willump",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Nunu/Skins/Base/Images/nunu_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Nunu/Skins/Base/Images/nunu_splash_tile_0.jpg"
+    },
+    {
+      "championId": 22,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 22000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Ashe",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ashe/Skins/Base/Images/ashe_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ashe/Skins/Base/Images/ashe_splash_tile_0.jpg"
+    },
+    {
+      "championId": 22,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 22003,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Ashe Bretã",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1623608217000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ashe/Skins/Skin03/Images/ashe_splash_centered_3.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ashe/Skins/Skin03/Images/ashe_splash_tile_3.jpg"
+    },
+    {
+      "championId": 24,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 24000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Jax",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Jax/Skins/Base/Images/jax_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Jax/Skins/Base/Images/jax_splash_tile_0.jpg"
+    },
+    {
+      "championId": 25,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/25/25000.png",
+      "disabled": false,
+      "id": 25000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Morgana",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Morgana/Skins/Base/Images/morgana_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Morgana/Skins/Base/Images/morgana_splash_tile_0.jpg"
+    },
+    {
+      "championId": 25,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/25/25070.png",
+      "disabled": false,
+      "id": 25070,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Morgana de Porcelana",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1754793503000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Morgana/Skins/Skin70/Images/morgana_splash_centered_70.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Morgana/Skins/Skin70/Images/morgana_splash_tile_70.jpg"
+    },
+    {
+      "championId": 27,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 27000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Singed",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Singed/Skins/Base/Images/singed_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Singed/Skins/Base/Images/singed_splash_tile_0.jpg"
+    },
+    {
+      "championId": 29,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 29000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Twitch",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Twitch/Skins/Base/Images/twitch_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Twitch/Skins/Base/Images/twitch_splash_tile_0.jpg"
+    },
+    {
+      "championId": 29,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/29/29003.png",
+      "disabled": false,
+      "id": 29003,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Twitch Medieval",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1757041395000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Twitch/Skins/Skin03/Images/twitch_splash_centered_3.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Twitch/Skins/Skin03/Images/twitch_splash_tile_3.jpg"
+    },
+    {
+      "championId": 30,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 30000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Karthus",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Karthus/Skins/Base/Images/karthus_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Karthus/Skins/Base/Images/karthus_splash_tile_0.jpg"
+    },
+    {
+      "championId": 32,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 32000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Amumu",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Amumu/Skins/Base/Images/amumu_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Amumu/Skins/Base/Images/amumu_splash_tile_0.jpg"
+    },
+    {
+      "championId": 34,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 34000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Anivia",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Anivia/Skins/Base/Images/anivia_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Anivia/Skins/Base/Images/anivia_splash_tile_0.jpg"
+    },
+    {
+      "championId": 35,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 35000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Shaco",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Shaco/Skins/Base/Images/shaco_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Shaco/Skins/Base/Images/shaco_splash_tile_0.jpg"
+    },
+    {
+      "championId": 37,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 37000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Sona",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Sona/Skins/Base/Images/sona_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Sona/Skins/Base/Images/sona_splash_tile_0.jpg"
+    },
+    {
+      "championId": 37,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/37/37056.png",
+      "disabled": false,
+      "id": 37056,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Sona Vitoriosa",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1728684075000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Sona/Skins/Skin56/Images/sona_splash_centered_56.SKINS_Sona_Skin56.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Sona/Skins/Skin56/Images/sona_splash_tile_56.SKINS_Sona_Skin56.jpg"
+    },
+    {
+      "championId": 38,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 38000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Kassadin",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Kassadin/Skins/Base/Images/kassadin_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Kassadin/Skins/Base/Images/kassadin_splash_tile_0.jpg"
+    },
+    {
+      "championId": 39,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 39000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Irelia",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Irelia/Skins/Base/Images/irelia_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Irelia/Skins/Base/Images/irelia_splash_tile_0.jpg"
+    },
+    {
+      "championId": 39,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/39/39006.png",
+      "disabled": false,
+      "id": 39006,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Irelia Espada Divina",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1671978062000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Irelia/Skins/Skin06/Images/irelia_splash_centered_6.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Irelia/Skins/Skin06/Images/irelia_splash_tile_6.jpg"
+    },
+    {
+      "championId": 40,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 40000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Janna",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Janna/Skins/Base/Images/janna_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Janna/Skins/Base/Images/janna_splash_tile_0.jpg"
+    },
+    {
+      "championId": 43,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 43000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Karma",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Karma/Skins/Base/Images/karma_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Karma/Skins/Base/Images/karma_splash_tile_0.jpg"
+    },
+    {
+      "championId": 43,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/43/43027.png",
+      "disabled": false,
+      "id": 43027,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Karma Destruída",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1643998639000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Karma/Skins/Skin27/Images/karma_splash_centered_27.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Karma/Skins/Skin27/Images/karma_splash_tile_27.jpg"
+    },
+    {
+      "championId": 45,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 45000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Veigar",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Veigar/Skins/Base/Images/veigar_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Veigar/Skins/Base/Images/veigar_splash_tile_0.jpg"
+    },
+    {
+      "championId": 51,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/51/51000.png",
+      "disabled": false,
+      "id": 51000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Caitlyn",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Caitlyn/Skins/Base/Images/caitlyn_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Caitlyn/Skins/Base/Images/caitlyn_splash_tile_0.jpg"
+    },
+    {
+      "championId": 51,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/51/51011.png",
+      "disabled": false,
+      "id": 51011,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Pulsefire Caitlyn",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1650560837000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Caitlyn/Skins/Skin11/Images/caitlyn_splash_centered_11.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Caitlyn/Skins/Skin11/Images/caitlyn_splash_tile_11.jpg"
+    },
+    {
+      "championId": 53,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/53/53000.png",
+      "disabled": false,
+      "id": 53000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Blitzcrank",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Blitzcrank/Skins/Base/Images/blitzcrank_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Blitzcrank/Skins/Base/Images/blitzcrank_splash_tile_0.jpg"
+    },
+    {
+      "championId": 53,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 53006,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "iBlitzcrank",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1765930140000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Blitzcrank/Skins/Skin06/Images/blitzcrank_splash_centered_6.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Blitzcrank/Skins/Skin06/Images/blitzcrank_splash_tile_6.jpg"
+    },
+    {
+      "championId": 53,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 53007,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Riot Blitzcrank",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1671747146000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Blitzcrank/Skins/Skin07/Images/blitzcrank_splash_centered_7.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Blitzcrank/Skins/Skin07/Images/blitzcrank_splash_tile_7.jpg"
+    },
+    {
+      "championId": 54,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 54000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Malphite",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Malphite/Skins/Base/Images/malphite_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Malphite/Skins/Base/Images/malphite_splash_tile_0.jpg"
+    },
+    {
+      "championId": 54,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/54/54006.png",
+      "disabled": false,
+      "id": 54006,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Mech Malphite",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1757123763000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Malphite/Skins/Skin06/Images/malphite_splash_centered_6.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Malphite/Skins/Skin06/Images/malphite_splash_tile_6.jpg"
+    },
+    {
+      "championId": 55,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 55000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Katarina",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Katarina/Skins/Base/Images/katarina_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Katarina/Skins/Base/Images/katarina_splash_tile_0.jpg"
+    },
+    {
+      "championId": 55,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 55007,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Katarina Noite Infeliz",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1611331469000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Katarina/Skins/Skin07/Images/katarina_splash_centered_7.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Katarina/Skins/Skin07/Images/katarina_splash_tile_7.jpg"
+    },
+    {
+      "championId": 59,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 59000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Jarvan IV",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/JarvanIV/Skins/Base/Images/jarvaniv_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/JarvanIV/Skins/Base/Images/jarvaniv_splash_tile_0.jpg"
+    },
+    {
+      "championId": 60,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 60034,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Elise Baile da Rosa Negra",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1741106164000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Elise/Skins/Skin34/Images/elise_splash_centered_34.SKINS_Elise_CARE_Skin34.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Elise/Skins/Skin34/Images/elise_splash_tile_34.SKINS_Elise_CARE_Skin34.jpg"
+    },
+    {
+      "championId": 61,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 61000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Orianna",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Orianna/Skins/Base/Images/orianna_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Orianna/Skins/Base/Images/orianna_splash_tile_0.jpg"
+    },
+    {
+      "championId": 62,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 62000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Wukong",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/MonkeyKing/Skins/Base/Images/monkeyking_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/MonkeyKing/Skins/Base/Images/monkeyking_splash_tile_0.jpg"
+    },
+    {
+      "championId": 62,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/62/62004.png",
+      "disabled": false,
+      "id": 62004,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Wukong do Submundo",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1756771568000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/MonkeyKing/Skins/Skin04/Images/monkeyking_splash_centered_4.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/MonkeyKing/Skins/Skin04/Images/monkeyking_splash_tile_4.jpg"
+    },
+    {
+      "championId": 63,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 63000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Brand",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Brand/Skins/Base/Images/brand_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Brand/Skins/Base/Images/brand_splash_tile_0.jpg"
+    },
+    {
+      "championId": 64,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 64000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Lee Sin",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/LeeSin/Skins/Base/Images/leesin_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/LeeSin/Skins/Base/Images/leesin_splash_tile_0.jpg"
+    },
+    {
+      "championId": 64,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/64/64004.png",
+      "disabled": false,
+      "id": 64004,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Lee Sin Muay Thai",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1708656568000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/LeeSin/Skins/Skin04/Images/leesin_splash_centered_4.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/LeeSin/Skins/Skin04/Images/leesin_splash_tile_4.jpg"
+    },
+    {
+      "championId": 64,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/64/64029.png",
+      "disabled": false,
+      "id": 64029,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "FPX Lee Sin",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1652456684000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/LeeSin/Skins/Skin29/Images/leesin_splash_centered_29.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/LeeSin/Skins/Skin29/Images/leesin_splash_tile_29.jpg"
+    },
+    {
+      "championId": 67,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 67000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Vayne",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Vayne/Skins/Base/Images/vayne_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Vayne/Skins/Base/Images/vayne_splash_tile_0.jpg"
+    },
+    {
+      "championId": 67,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/67/67032.png",
+      "disabled": false,
+      "id": 67032,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Vayne Morcego de Batalha",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1757123795000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Vayne/Skins/Skin32/Images/vayne_splash_centered_32.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Vayne/Skins/Skin32/Images/vayne_splash_tile_32.jpg"
+    },
+    {
+      "championId": 69,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/69/69000.png",
+      "disabled": false,
+      "id": 69000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Cassiopeia",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Cassiopeia/Skins/Base/Images/cassiopeia_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Cassiopeia/Skins/Base/Images/cassiopeia_splash_tile_0.jpg"
+    },
+    {
+      "championId": 72,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 72000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Skarner",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Skarner/Skins/Base/Images/skarner_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Skarner/Skins/Base/Images/skarner_splash_tile_0.jpg"
+    },
+    {
+      "championId": 79,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 79000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Gragas",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Gragas/Skins/Base/Images/gragas_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Gragas/Skins/Base/Images/gragas_splash_tile_0.jpg"
+    },
+    {
+      "championId": 80,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 80000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Pantheon",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Pantheon/Skins/Base/Images/pantheon_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Pantheon/Skins/Base/Images/pantheon_splash_tile_0.jpg"
+    },
+    {
+      "championId": 81,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 81000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Ezreal",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ezreal/Skins/Base/Images/ezreal_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ezreal/Skins/Base/Images/ezreal_splash_tile_0.jpg"
+    },
+    {
+      "championId": 81,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 81009,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Ezreal Fliperama",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1623173066000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ezreal/Skins/Skin09/Images/ezreal_splash_centered_9.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ezreal/Skins/Skin09/Images/ezreal_splash_tile_9.jpg"
+    },
+    {
+      "championId": 81,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/81/81019.png",
+      "disabled": false,
+      "id": 81019,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "SSG Ezreal",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1619298915000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ezreal/Skins/Skin19/Images/ezreal_splash_centered_19.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ezreal/Skins/Skin19/Images/ezreal_splash_tile_19.jpg"
+    },
+    {
+      "championId": 83,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 83000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Yorick",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Yorick/Skins/Base/Images/yorick_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Yorick/Skins/Base/Images/yorick_splash_tile_0.jpg"
+    },
+    {
+      "championId": 84,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 84000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Akali",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Akali/Skins/Base/Images/akali_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Akali/Skins/Base/Images/akali_splash_tile_0.jpg"
+    },
+    {
+      "championId": 84,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/84/84050.png",
+      "disabled": false,
+      "id": 84050,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Akali Pesadelo na Cidade do Crime",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1658676808000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Akali/Skins/Skin50/Images/akali_splash_centered_50.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Akali/Skins/Skin50/Images/akali_splash_tile_50.jpg"
+    },
+    {
+      "championId": 86,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/86/86000.png",
+      "disabled": false,
+      "id": 86000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Garen",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Garen/Skins/Base/Images/garen_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Garen/Skins/Base/Images/garen_splash_tile_0.jpg"
+    },
+    {
+      "championId": 89,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 89000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Leona",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Leona/Skins/Base/Images/leona_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Leona/Skins/Base/Images/leona_splash_tile_0.jpg"
+    },
+    {
+      "championId": 90,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 90000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Malzahar",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Malzahar/Skins/Base/Images/malzahar_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Malzahar/Skins/Base/Images/malzahar_splash_tile_0.jpg"
+    },
+    {
+      "championId": 90,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/90/90018.png",
+      "disabled": false,
+      "id": 90018,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Melzahar",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1673821519000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Malzahar/Skins/Skin18/Images/malzahar_splash_centered_18.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Malzahar/Skins/Skin18/Images/malzahar_splash_tile_18.jpg"
+    },
+    {
+      "championId": 90,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 90038,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Malzahar Três Honras",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1757041395000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Malzahar/Skins/Skin38/Images/malzahar_splash_centered_38.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Malzahar/Skins/Skin38/Images/malzahar_splash_tile_38.jpg"
+    },
+    {
+      "championId": 91,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 91000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Talon",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Talon/Skins/Base/Images/talon_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Talon/Skins/Base/Images/talon_splash_tile_0.jpg"
+    },
+    {
+      "championId": 91,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/91/91029.png",
+      "disabled": false,
+      "id": 91029,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Talon Rosa Definhada",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1670375856000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Talon/Skins/Skin29/Images/talon_splash_centered_29.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Talon/Skins/Skin29/Images/talon_splash_tile_29.jpg"
+    },
+    {
+      "championId": 96,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 96000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Kog'Maw",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/KogMaw/Skins/Base/Images/kogmaw_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/KogMaw/Skins/Base/Images/kogmaw_splash_tile_0.jpg"
+    },
+    {
+      "championId": 96,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/96/96055.png",
+      "disabled": false,
+      "id": 96055,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Kog'Maw Vitorioso",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1716228857000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/KogMaw/Skins/Skin55/Images/kogmaw_splash_centered_55.SKINS_KogMaw_Skin55.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/KogMaw/Skins/Skin55/Images/kogmaw_splash_tile_55.SKINS_KogMaw_Skin55.jpg"
+    },
+    {
+      "championId": 98,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 98051,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Shen Três Honras",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1757041395000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Shen/Skins/Skin51/Images/shen_splash_centered_51.SKINS_Shen_Skin51.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Shen/Skins/Skin51/Images/shen_splash_tile_51.SKINS_Shen_Skin51.jpg"
+    },
+    {
+      "championId": 99,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 99000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Lux",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Lux/Skins/Base/Images/lux_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Lux/Skins/Base/Images/lux_splash_tile_0.jpg"
+    },
+    {
+      "championId": 99,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 99015,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Lux Academia de Batalha",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1629483991000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Lux/Skins/Skin15/Images/lux_splash_centered_15.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Lux/Skins/Skin15/Images/lux_splash_tile_15.jpg"
+    },
+    {
+      "championId": 103,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 103000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Ahri",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ahri/Skins/Base/Images/ahri_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ahri/Skins/Base/Images/ahri_splash_tile_0.jpg"
+    },
+    {
+      "championId": 103,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/103/103027.png",
+      "disabled": false,
+      "id": 103027,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Ahri Florescer Espiritual",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1631298003000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ahri/Skins/Skin27/Images/ahri_splash_centered_27.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ahri/Skins/Skin27/Images/ahri_splash_tile_27.jpg"
+    },
+    {
+      "championId": 104,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 104000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Graves",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Graves/Skins/Base/Images/graves_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Graves/Skins/Base/Images/graves_splash_tile_0.jpg"
+    },
+    {
+      "championId": 105,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/105/105000.png",
+      "disabled": false,
+      "id": 105000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Fizz",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Fizz/Skins/Base/Images/fizz_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Fizz/Skins/Base/Images/fizz_splash_tile_0.jpg"
+    },
+    {
+      "championId": 105,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 105001,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Fizz Atlante",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1756689193000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Fizz/Skins/Skin01/Images/fizz_splash_centered_1.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Fizz/Skins/Skin01/Images/fizz_splash_tile_1.jpg"
+    },
+    {
+      "championId": 117,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 117000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Lulu",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Lulu/Skins/Base/Images/lulu_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Lulu/Skins/Base/Images/lulu_splash_tile_0.jpg"
+    },
+    {
+      "championId": 119,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 119000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Draven",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Draven/Skins/Base/Images/draven_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Draven/Skins/Base/Images/draven_splash_tile_0.jpg"
+    },
+    {
+      "championId": 122,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/122/122000.png",
+      "disabled": false,
+      "id": 122000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Darius",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Darius/Skins/Base/Images/darius_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Darius/Skins/Base/Images/darius_splash_tile_0.jpg"
+    },
+    {
+      "championId": 122,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 122003,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Darius Rei dos Bretões",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1644006944000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Darius/Skins/Skin03/Images/darius_splash_centered_3.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Darius/Skins/Skin03/Images/darius_splash_tile_3.jpg"
+    },
+    {
+      "championId": 122,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 122015,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Deus-Rei Darius",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1642701064000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Darius/Skins/Skin15/Images/darius_splash_centered_15.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Darius/Skins/Skin15/Images/darius_splash_tile_15.jpg"
+    },
+    {
+      "championId": 126,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 126000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Jayce",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Jayce/Skins/Base/Images/jayce_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Jayce/Skins/Base/Images/jayce_splash_tile_0.jpg"
+    },
+    {
+      "championId": 127,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 127000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Lissandra",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Lissandra/Skins/Base/Images/lissandra_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Lissandra/Skins/Base/Images/lissandra_splash_tile_0.jpg"
+    },
+    {
+      "championId": 131,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 131000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Diana",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Diana/Skins/Base/Images/diana_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Diana/Skins/Base/Images/diana_splash_tile_0.jpg"
+    },
+    {
+      "championId": 131,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 131003,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Diana Infernal",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1626796305000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Diana/Skins/skin03/Images/diana_splash_centered_3.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Diana/Skins/skin03/Images/diana_splash_tile_3.jpg"
+    },
+    {
+      "championId": 131,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 131011,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Diana Lua Sangrenta",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1657446721000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Diana/Skins/Skin11/Images/diana_splash_centered_11.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Diana/Skins/Skin11/Images/diana_splash_tile_11.jpg"
+    },
+    {
+      "championId": 134,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 134000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Syndra",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Syndra/Skins/Base/Images/syndra_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Syndra/Skins/Base/Images/syndra_splash_tile_0.jpg"
+    },
+    {
+      "championId": 136,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 136000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Aurelion Sol",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/AurelionSol/Skins/Base/Images/aurelionsol_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/AurelionSol/Skins/Base/Images/aurelionsol_splash_tile_0.jpg"
+    },
+    {
+      "championId": 154,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/154/154000.png",
+      "disabled": false,
+      "id": 154000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Zac",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Zac/Skins/Base/Images/zac_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Zac/Skins/Base/Images/zac_splash_tile_0.jpg"
+    },
+    {
+      "championId": 157,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 157000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Yasuo",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Yasuo/Skins/Base/Images/yasuo_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Yasuo/Skins/Base/Images/yasuo_splash_tile_0.jpg"
+    },
+    {
+      "championId": 166,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 166020,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Akshan Três Honras",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1757041395000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Akshan/Skins/Skin20/Images/akshan_splash_centered_20.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Akshan/Skins/Skin20/Images/akshan_splash_tile_20.jpg"
+    },
+    {
+      "championId": 202,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 202000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Jhin",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Jhin/Skins/Base/Images/jhin_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Jhin/Skins/Base/Images/jhin_splash_tile_0.jpg"
+    },
+    {
+      "championId": 203,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 203000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Kindred",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Kindred/skins/base/Images/kindred_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Kindred/skins/base/Images/kindred_splash_tile_0.jpg"
+    },
+    {
+      "championId": 222,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 222000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Jinx",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Jinx/Skins/Base/Images/jinx_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Jinx/Skins/Base/Images/jinx_splash_tile_0.jpg"
+    },
+    {
+      "championId": 222,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/222/222004.png",
+      "disabled": false,
+      "id": 222004,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Jinx Guardiã Estelar",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1754754339000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Jinx/Skins/Skin04/Images/jinx_splash_centered_4.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Jinx/Skins/Skin04/Images/jinx_splash_tile_4.jpg"
+    },
+    {
+      "championId": 233,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 233000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Briar",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Briar/Skins/Base/Images/Briar_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Briar/Skins/Base/Images/Briar_splash_tile_0.jpg"
+    },
+    {
+      "championId": 234,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 234000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Viego",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Viego/Skins/Base/Images/viego_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Viego/Skins/Base/Images/viego_splash_tile_0.jpg"
+    },
+    {
+      "championId": 235,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 235000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Senna",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Senna/Skins/Base/Images/senna_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Senna/Skins/Base/Images/senna_splash_tile_0.jpg"
+    },
+    {
+      "championId": 236,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/236/236000.png",
+      "disabled": false,
+      "id": 236000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Lucian",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Lucian/Skins/Base/Images/lucian_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Lucian/Skins/Base/Images/lucian_splash_tile_0.jpg"
+    },
+    {
+      "championId": 238,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 238000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Zed",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Zed/Skins/Base/Images/zed_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Zed/Skins/Base/Images/zed_splash_tile_0.jpg"
+    },
+    {
+      "championId": 238,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/238/238001.png",
+      "disabled": false,
+      "id": 238001,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Zed Lâmina do Trovão",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1676845452000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Zed/Skins/Skin01/Images/zed_splash_centered_1.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Zed/Skins/Skin01/Images/zed_splash_tile_1.jpg"
+    },
+    {
+      "championId": 238,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/238/238003.png",
+      "disabled": false,
+      "id": 238003,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "PROJETO: Zed",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1644515781000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Zed/Skins/Skin03/Images/zed_splash_centered_3.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Zed/Skins/Skin03/Images/zed_splash_tile_3.jpg"
+    },
+    {
+      "championId": 238,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/238/238015.png",
+      "disabled": false,
+      "id": 238015,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Zed PsyOps",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1609164991000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Zed/Skins/Skin15/Images/zed_splash_centered_15.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Zed/Skins/Skin15/Images/zed_splash_tile_15.jpg"
+    },
+    {
+      "championId": 240,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 240000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Kled",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Kled/Skins/Base/Images/kled_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Kled/Skins/Base/Images/kled_splash_tile_0.jpg"
+    },
+    {
+      "championId": 245,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 245000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Ekko",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ekko/Skins/Base/Images/ekko_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ekko/Skins/Base/Images/ekko_splash_tile_0.jpg"
+    },
+    {
+      "championId": 245,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 245003,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "PROJETO: Ekko",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1650056118000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ekko/Skins/skin03/Images/ekko_splash_centered_3.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ekko/Skins/skin03/Images/ekko_splash_tile_3.jpg"
+    },
+    {
+      "championId": 245,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/245/245019.png",
+      "disabled": false,
+      "id": 245019,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Ekko True Damage",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1651687053000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ekko/Skins/Skin19/Images/ekko_splash_centered_19.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ekko/Skins/Skin19/Images/ekko_splash_tile_19.jpg"
+    },
+    {
+      "championId": 245,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/245/245045.png",
+      "disabled": false,
+      "id": 245045,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Ekko Guardião Estelar",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1679693081000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Ekko/Skins/Skin45/Images/ekko_splash_centered_45.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Ekko/Skins/Skin45/Images/ekko_splash_tile_45.jpg"
+    },
+    {
+      "championId": 246,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 246000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Qiyana",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Qiyana/Skins/Base/Images/qiyana_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Qiyana/Skins/Base/Images/qiyana_splash_tile_0.jpg"
+    },
+    {
+      "championId": 246,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/246/246011.png",
+      "disabled": false,
+      "id": 246011,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Qiyana Rainha de Batalha",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1651953069000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Qiyana/Skins/Skin11/Images/qiyana_splash_centered_11.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Qiyana/Skins/Skin11/Images/qiyana_splash_tile_11.jpg"
+    },
+    {
+      "championId": 267,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 267000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Nami",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Nami/Skins/Base/Images/nami_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Nami/Skins/Base/Images/nami_splash_tile_0.jpg"
+    },
+    {
+      "championId": 267,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/267/267024.png",
+      "disabled": false,
+      "id": 267024,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Nami Destino Cósmico",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1635063570000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Nami/Skins/Skin24/Images/nami_splash_centered_24.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Nami/Skins/Skin24/Images/nami_splash_tile_24.jpg"
+    },
+    {
+      "championId": 268,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 268000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Azir",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Azir/Skins/Base/Images/azir_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Azir/Skins/Base/Images/azir_splash_tile_0.jpg"
+    },
+    {
+      "championId": 268,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 268002,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Azir Senhor dos Túmulos",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1644695442000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Azir/Skins/Skin02/Images/azir_splash_centered_2.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Azir/Skins/Skin02/Images/azir_splash_tile_2.jpg"
+    },
+    {
+      "championId": 268,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 268003,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "SKT T1 Azir",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1660954832000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Azir/Skins/skin03/Images/azir_splash_centered_3.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Azir/Skins/skin03/Images/azir_splash_tile_3.jpg"
+    },
+    {
+      "championId": 412,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 412000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Thresh",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Thresh/Skins/Base/Images/thresh_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Thresh/Skins/Base/Images/thresh_splash_tile_0.jpg"
+    },
+    {
+      "championId": 429,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 429000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Kalista",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Kalista/Skins/Base/Images/kalista_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Kalista/Skins/Base/Images/kalista_splash_tile_0.jpg"
+    },
+    {
+      "championId": 432,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/432/432000.png",
+      "disabled": false,
+      "id": 432000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Bardo",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Bard/Skins/Base/Images/bard_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Bard/Skins/Base/Images/bard_splash_tile_0.jpg"
+    },
+    {
+      "championId": 517,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 517000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Sylas",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Sylas/Skins/Base/Images/sylas_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Sylas/Skins/Base/Images/sylas_splash_tile_0.jpg"
+    },
+    {
+      "championId": 518,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 518000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Neeko",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Neeko/Skins/Base/Images/neeko_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Neeko/Skins/Base/Images/neeko_splash_tile_0.jpg"
+    },
+    {
+      "championId": 555,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 555000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Pyke",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Pyke/Skins/Base/Images/pyke_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Pyke/Skins/Base/Images/pyke_splash_tile_0.jpg"
+    },
+    {
+      "championId": 555,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/555/555016.png",
+      "disabled": false,
+      "id": 555016,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "PROJETO: Pyke",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1644695929000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Pyke/Skins/Skin16/Images/pyke_splash_centered_16.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Pyke/Skins/Skin16/Images/pyke_splash_tile_16.jpg"
+    },
+    {
+      "championId": 711,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 711000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Vex",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Vex/Skins/Base/Images/vex_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Vex/Skins/Base/Images/vex_splash_tile_0.jpg"
+    },
+    {
+      "championId": 777,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 777000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Yone",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Yone/Skins/Base/Images/yone_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Yone/Skins/Base/Images/yone_splash_tile_0.jpg"
+    },
+    {
+      "championId": 777,
+      "chromaPath": "/lol-game-data/assets/v1/champion-chroma-images/777/777001.png",
+      "disabled": false,
+      "id": 777001,
+      "isBase": false,
+      "lastSelected": false,
+      "name": "Yone Florescer Espiritual",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 1658002632000,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Yone/Skins/Skin01/Images/yone_splash_centered_1.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Yone/Skins/Skin01/Images/yone_splash_tile_1.jpg"
+    },
+    {
+      "championId": 876,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 876000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Lillia",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Lillia/Skins/Base/Images/lillia_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Lillia/Skins/Base/Images/lillia_splash_tile_0.jpg"
+    },
+    {
+      "championId": 893,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 893000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Aurora",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Aurora/Skins/Base/Images/Aurora_splash_centered_0.Aurora.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Aurora/Skins/Base/Images/Aurora_splash_tile_0.Aurora.jpg"
+    },
+    {
+      "championId": 897,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 897000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "K'Sante",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/KSante/Skins/Base/Images/KSante_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/KSante/Skins/Base/Images/KSante_splash_tile_0.jpg"
+    },
+    {
+      "championId": 904,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 904000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Zaahen",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Zaahen/Skins/Base/Images/Zaahen_splash_centered_0.Zaahen.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Zaahen/Skins/Base/Images/Zaahen_splash_tile_0.Zaahen.jpg"
+    },
+    {
+      "championId": 950,
+      "chromaPath": null,
+      "disabled": false,
+      "id": 950000,
+      "isBase": true,
+      "lastSelected": false,
+      "name": "Naafiri",
+      "ownership": {
+        "loyaltyReward": false,
+        "owned": true,
+        "rental": {
+          "endDate": 0,
+          "purchaseDate": 0,
+          "rented": false,
+          "winCountRemaining": 0
+        },
+        "xboxGPReward": false
+      },
+      "skinAugments": {
+        "augments": []
+      },
+      "splashPath": "/lol-game-data/assets/ASSETS/Characters/Naafiri/Skins/Base/Images/naafiri_splash_centered_0.jpg",
+      "stillObtainable": false,
+      "tilePath": "/lol-game-data/assets/ASSETS/Characters/Naafiri/Skins/Base/Images/naafiri_splash_tile_0.jpg"
+    }
+  ]
+}
